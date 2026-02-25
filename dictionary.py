@@ -53,24 +53,6 @@ for index, item in enumerate(store_items):
     print("\t", "Description: ", item["description"])
 
 
-"""
-more = (input("Please select a pet to learn more of"))
-if more == ("input"):
-    print(store_items[]["name"])
-    print(store_items[]["price"])
-    print(store_items[]["description"])
-"""
-
-""" elif more == ("0"):
-    print(store_items[0]["name"])
-    print(store_items[0]["price"])
-    print(store_items[0]["description"])
-
-elif more == ("1"):
-    print(store_items[1]["name"])
-    print(store_items[1]["price"])
-    print(store_items[1]["description"]) """
-
 
 
 
